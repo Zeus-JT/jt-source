@@ -309,34 +309,39 @@ if changed:
         json.dump(mine, f, ensure_ascii=False, indent=2)
 
 # JT Files: releases de GitHub de Jeremy
-req = urllib.request.Request(
-    "https://api.github.com/repos/Zeus-JT/jt-files/releases?per_page=1",
-    headers={"Accept": "application/vnd.github+json", "User-Agent": "jt-source-updater"},
-)
-with urllib.request.urlopen(req) as r:
-    releases = json.load(r)
-if releases:
-    release = releases[0]
-    version = release["tag_name"].lstrip("v")
-    ipa = next(a for a in release["assets"] if a["name"].endswith(".ipa"))
-    for app in mine["apps"]:
-        if app["bundleIdentifier"] == "com.zeusjt.jtfiles":
-            current = app["versions"][0]["version"]
-            if current != version:
-                old = app["versions"][0]
-                app["versions"] = [{
-                    "version": version,
-                    "buildVersion": old.get("buildVersion", "1"),
-                    "date": release["published_at"][:10],
-                    "localizedDescription": old.get("localizedDescription", ""),
-                    "downloadURL": ipa["browser_download_url"],
-                    "size": ipa["size"],
-                    "minOSVersion": old.get("minOSVersion", "17.0"),
-                }]
-                changed = True
-                print(f"JT Files: {current} -> {version}")
-            else:
-                print(f"JT Files: sin cambios ({current})")
+# El repo de la app fue borrado el 2026-12-21: si no responde, se salta
+# esta app y el resto de la fuente se actualiza igual.
+try:
+    req = urllib.request.Request(
+        "https://api.github.com/repos/Zeus-JT/jt-files/releases?per_page=1",
+        headers={"Accept": "application/vnd.github+json", "User-Agent": "jt-source-updater"},
+    )
+    with urllib.request.urlopen(req) as r:
+        releases = json.load(r)
+    if releases:
+        release = releases[0]
+        version = release["tag_name"].lstrip("v")
+        ipa = next(a for a in release["assets"] if a["name"].endswith(".ipa"))
+        for app in mine["apps"]:
+            if app["bundleIdentifier"] == "com.zeusjt.jtfiles":
+                current = app["versions"][0]["version"]
+                if current != version:
+                    old = app["versions"][0]
+                    app["versions"] = [{
+                        "version": version,
+                        "buildVersion": old.get("buildVersion", "1"),
+                        "date": release["published_at"][:10],
+                        "localizedDescription": old.get("localizedDescription", ""),
+                        "downloadURL": ipa["browser_download_url"],
+                        "size": ipa["size"],
+                        "minOSVersion": old.get("minOSVersion", "17.0"),
+                    }]
+                    changed = True
+                    print(f"JT Files: {current} -> {version}")
+                else:
+                    print(f"JT Files: sin cambios ({current})")
+except Exception as e:
+    print(f"JT Transfer: se salta por ahora ({e})")
 
 if changed:
     with open("source.json", "w", encoding="utf-8") as f:
