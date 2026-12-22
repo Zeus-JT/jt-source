@@ -1,0 +1,795 @@
+{
+  "name": "JT Source",
+  "identifier": "com.zeusjt.source",
+  "subtitle": "Apps seleccionadas por Jeremy 🇩🇴",
+  "description": "Fuente personal de Jeremy (Zeus-JT) compatible con SideStore, LiveContainer y AltStore. Si no funciona, lo construyo yo mismo.",
+  "iconURL": "https://github.com/Zeus-JT.png",
+  "website": "https://github.com/Zeus-JT",
+  "tintColor": "2EC4B6",
+  "featuredApps": [
+    "cz.kolbi.wqfiles"
+  ],
+  "apps": [
+    {
+      "name": "JT Transfer",
+      "bundleIdentifier": "com.zeusjt.jtfiles",
+      "developerName": "Jeremy Tineo (Zeus-JT)",
+      "subtitle": "⭐ Mis apps — envía y recibe archivos por WiFi.",
+      "localizedDescription": "JT Files es la primera app creada por Jeremy. Comparte archivos por WiFi local, sin cables ni internet.\n\nQUÉ ES Y PARA QUÉ SIRVE\nAgregas archivos dentro de la app, enciendes el servidor y desde tu computadora abres la dirección que muestra para descargarlos. Todo por tu red local.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer.\n\nAVISOS IMPORTANTES\nEl iPhone y la computadora deben estar en la misma red WiFi. La primera vez iOS pedirá permiso de red local.",
+      "iconURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/jtfiles.png",
+      "tintColor": "2EC4B6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "8",
+          "date": "2026-12-21",
+          "localizedDescription": "Todos los tipos de archivo, carpetas, ZIP, fragmentos con progreso, Bonjour y botones Enviar/Recibir.",
+          "downloadURL": "https://github.com/Zeus-JT/jt-transfer/releases/download/v2.4/JTFiles.ipa",
+          "size": 155163,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.5",
+      "buildVersion": "9",
+      "size": 161937,
+      "downloadURL": "https://github.com/Zeus-JT/jt-transfer/releases/download/v2.5/JTFiles.ipa"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "Instala apps fuera del App Store, sin computadora.",
+      "localizedDescription": "SideStore es la tienda alternativa más famosa para iPhone: un fork de AltStore que firma e instala apps (.ipa) directamente en el dispositivo, sin computadora después de la instalación inicial. Código abierto (AGPL-3.0).\n\nQUÉ ES Y PARA QUÉ SIRVE\nPermite instalar apps de fuentes como esta, renovarlas cada 7 días con tu Apple ID gratuito y usar servidores Anisette propios o públicos. Es la base de todo este mundo: esta misma fuente se usa dentro de SideStore.\n\nCÓMO INSTALARLA\nLa primera instalación se hace con computadora (iloader) o desde LiveContainer; la guía completa está en mi perfil de GitHub. Si ya tienes SideStore, esta ficha te sirve para actualizarlo o reinstalarlo.\n\nAVISOS\nCon Apple ID gratuito solo puedes tener 3 apps firmadas a la vez; LiveContainer (también en esta fuente) ayuda a saltar ese límite.",
+      "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "8A2BE2",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.6.4",
+          "buildVersion": "1",
+          "date": "2026-09-09",
+          "localizedDescription": "Versión estable oficial.",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "size": 27609918,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "Corre muchas apps en un solo espacio",
+      "localizedDescription": "El contenedor que rompe el límite de 3 apps de la cuenta gratis, del equipo de LiveContainer. Código abierto y gratis.\n\n¿Para qué sirve?\n• Corre apps .ipa dentro de sí mismo, sin instalarlas en el sistema: puedes tener decenas de apps usando un solo espacio de firma\n• Combinado con SideStore (LiveContainer+SideStore) es la configuración recomendada: firmas y refrescas desde el mismo iPhone\n• Multitarea, fuentes AltStore dentro del contenedor y modo sin JIT\n\nCómo se instala:\n1. La forma completa: instala LiveContainer+SideStore desde una computadora con iloader (mira la guía en mi perfil)\n2. O agrega esta fuente en SideStore e instala LiveContainer solo (necesita SideStore 0.6.2+ o AltStore 2.2.1+)\n3. Dentro de LiveContainer, agrega tus fuentes o importa .ipa con el botón +\n\nFuente oficial: github.com/LiveContainer/LiveContainer/releases/download/1.0/apps.json\nProyecto original: github.com/LiveContainer/LiveContainer",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "5E5CE6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "1",
+          "date": "2026-07-17",
+          "size": 4707271,
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "Corre apps dentro de un solo contenedor, sin gastar espacios de firma.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "Explorador de archivos y datos de apps para iOS 15 a 27",
+      "localizedDescription": "Explorador de archivos, gestor de datos de apps y limpiador de caché para iOS 15 a 27, creado por kolbicz. Sin jailbreak y sin exploit de kernel: usa las técnicas worse_query y hotd0g para llegar a los contenedores de datos de otras apps.\n\nQué puedes hacer con WQ Files:\n• Explorar los datos internos de cada app, sus App Groups, extensiones y contenedores del sistema, con el nombre e icono real de cada app en vez de códigos raros\n• Editor de archivos plist y visor/editor hexadecimal (con respaldo automático antes de editar)\n• Seleccionar, mover archivos entre apps, comprimir y extraer ZIP, importar archivos y carpetas completas\n• Resaltado de sintaxis, visor de bases de datos SQLite y reproductor multimedia\n• Respaldar, restaurar y borrar los datos de una app; compartir respaldos por AirDrop como ZIP\n• Limpiador de caché para liberar espacio\n• Acciones de Atajos para archivos, limpieza de caché y respaldos (iOS 16+)\n• Disponible en español y en decenas de idiomas\n\nImportante: en iOS 26 y 27 hasta 27.3 beta 1 usa worse_query, que necesita firmarse con SideStore o AltStore (ellos crean el App Group automáticamente). En iOS 15 a 18 y 27.3 beta 2 en adelante usa hotd0g, sin requisitos especiales.\n\nOjo: es una herramienta poderosa. Borrar o editar datos de otra app puede dañarla, así que haz respaldo antes de tocar nada importante.\n\nProyecto original y código abierto: github.com/kolbicz/WQFiles",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "1E8FC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "size": 4250537,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "localizedDescription": "Windows keep several places open at once, each with its own tabs. Favorites can be reordered, thumbnails load more reliably, and SQLite databases keep their -wal through copy, delete, import and restore. Many smaller fixes from a full code review.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "macOS en tu iPhone y iPad",
+      "localizedDescription": "macOS en tu iPhone y iPad, creado por Leviidev. Henge corre macOS con su propio emulador: descarga la imagen oficial de Apple e instala macOS directo en tu dispositivo, sin necesitar una Mac.\n\nQué puedes hacer:\n• Instalar macOS Sonoma, Ventura, Sequoia y versiones más nuevas desde la pestaña Install\n• Usar Safari, Discord y apps de Mac dentro de tu iPhone\n• Portapapeles y carpeta compartida entre macOS y tu dispositivo\n• La pantalla funciona como un trackpad Magic Trackpad 2, con gestos de macOS\n• Salida a pantalla externa por USB-C en iPhone y iPad compatibles\n\nRequisitos importantes:\n• iOS 17 o posterior y chip A14 o M1 o más nuevo (tu iPhone 15 cumple)\n• JIT activado (StikDebug, el StikJIT integrado en iOS 26+, TrollStore o jailbreak)\n• Unos 43 GB libres para la instalación completa (menos con Sonoma y Ventura, que descargan 14.1 y 12.3 GB)\n\nOjo: es emulación, así que corre más lento que una Mac de verdad, sobre todo al iniciar sesión. Es para experimentar y presumir, no para trabajar pesado.\n\nProyecto original y código abierto: github.com/Leviidev/Henge",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
+      "tintColor": "2E6BFF",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/macs.png",
+        "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/trackpad.png",
+        "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/install.png",
+        "https://raw.githubusercontent.com/Leviidev/Henge/main/Screenshots/ipad.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "101",
+          "date": "2026-11-10",
+          "size": 9036911,
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "localizedDescription": "macOS Sonoma y Ventura con descargas más pequeñas, tema claro, gestos de trackpad y más velocidad. Necesita JIT, iOS 17+, chip A14/M1 o más nuevo y unos 43 GB libres (menos con Sonoma/Ventura).",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug Team",
+      "subtitle": "Activa el JIT desde tu iPhone (iOS 17.4+)",
+      "localizedDescription": "Activador de JIT y caja de herramientas para iOS 17.4 o posterior, del equipo StikDebug. Código abierto (AGPL-3.0).\n\n¿Para qué sirve?\nEl JIT (compilación justo a tiempo) es lo que hace que los emuladores y apps pesadas corran rápido en el iPhone. iOS normalmente lo bloquea, pero StikDebug lo activa desde el mismo iPhone, sin computadora cada vez. Es la pieza que necesitan apps como Henge (macOS en tu iPhone) y los emuladores para funcionar bien.\n\nCómo se usa:\n1. Instálalo desde esta fuente (o desde su fuente oficial: stikdebug.xyz/index.json). Ya no está en la App Store.\n2. La primera vez necesitas un archivo de emparejamiento (pairing file): con tu iPhone conectado a la computadora, en iloader ve a Manage Pairing File y toca Place junto a StikDebug. Solo se hace una vez.\n3. Activa la VPN local: en StikDebug, Settings > Set Up Loopback VPN (usa sing-box MT; antes era LocalDevVPN, que ya no está en la App Store, también sirve WireGuard con el perfil).\n4. Toca Enable JIT y elige la app que quieres acelerar. StikDebug la abre con el JIT activado.\n5. Si usas LiveContainer, en sus ajustes elige StikDebug como activador de JIT y activa Launch with JIT en cada app que lo necesite.\n\nOjo: la app que aceleres debe soportar JIT (tener el entitlement get-task-allow). En iOS 26 algunas apps necesitan además un script de JIT; StikDebug trae scripts para las apps conocidas y los asigna solo.\n\nProyecto original: github.com/StikDebug/StikDebug",
+      "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "tintColor": "3B86F7",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16",
+          "size": 17399661,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "localizedDescription": "Nueva migración de la VPN loopback, soporte correcto de Apple TV y correcciones varias.",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "Recupera apps removidas y versiones antiguas",
+      "localizedDescription": "Busca, descarga e instala las apps que ya son tuyas, de mengangs. Código abierto (GPL-2.0), gratis y sin anuncios.\n\n¿Para qué sirve?\n• Recuperar apps que fueron removidas de la App Store: si ya la descargaste antes con tu Apple ID, iPadn la busca por su App ID o por nombre y la vuelve a descargar, aunque ya no esté a la venta\n• Descargar versiones antiguas de tus apps (la versión que te gustaba, no la nueva)\n• Comparar precios de una app entre países\n• Descargar betas de TestFlight e instalar de forma nativa\n• Funciona con apps de iPhone, iPad, Apple TV y Mac\n\nCómo se usa:\n1. Instálalo desde esta fuente (o su fuente oficial: raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json)\n2. Inicia sesión con el Apple ID con el que descargaste tus apps\n3. Busca la app por nombre o por su App ID, elige la versión y descárgala\n4. Instálala desde la misma app\n\nImportante:\n• Solo funciona con apps que ya adquiriste con tu cuenta; no regala apps pagas ni salta la verificación de Apple. Si Apple retiró la descarga por completo, no hay forma de bajarla\n• Como pide tu Apple ID, descárgalo SOLO de los canales oficiales (su GitHub o esta fuente). Nada de páginas raras: hay sitios falsos haciéndose pasar por iPadn para robar cuentas\n• El repo público quedó archivado en la v2.3.5; las versiones nuevas salen primero en su Telegram oficial @ipadn_official\n\nProyecto original: github.com/mengangs/ipadn",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "tintColor": "111111",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/01-search.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/02-detail.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/03-versions.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg"
+      ],
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23",
+          "size": 50052300,
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "localizedDescription": "Correcciones para iOS 16/27 y iPadOS, TestFlight con Apple TV y las 177 regiones de la App Store personalizables.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Android 17 completo en tu iPhone",
+      "localizedDescription": "Android completo dentro de tu iPhone, de imxieyi. Código abierto (GPL-2.0) y gratis.\n\n¿Para qué sirve?\n• Corre Android 17 (LineageOS 24) dentro de iOS, con un kernel Linux real corriendo nativo y los gráficos por Metal: no es una página web ni una imitación, es Android de verdad\n• Instala y usa apps de Android en tu iPhone o iPad\n• Estuvo en la App Store, pero Apple lo removió por replicar un sistema operativo Android; ahora solo se instala por sideload\n\nRequisitos:\n• iOS 26 o posterior, iPhone o iPad con chip A14/M1 o más nuevo\n• El .ipa pesa como 1.3 GB: ten espacio libre y buena conexión para bajarlo\n\nCómo se instala:\n1. Agrega esta fuente en SideStore (o su fuente oficial: raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json)\n2. Busca Andarium e instálalo\n3. Ábrelo y deja que prepare Android la primera vez\n\nRendimiento y JIT:\n• Funciona sin JIT, pero con JIT rinde más del doble. Para activarlo: asigna el script universal a Andarium en StikDebug una sola vez, abre Andarium desde StikDebug y toca Turn on JIT en Performance\n• Ojo: las apps Android de 32 bits van mucho más lentas con JIT; si las usas, déjalo apagado\n• Con Apple ID gratis Android tiene menos RAM (SideStore no conserva el límite de memoria aumentado por defecto; AltStore 2.2+ sí)\n\nProyecto original: github.com/imxieyi/Kernarium",
+      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "tintColor": "0E7C86",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "size": 1274099672,
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "localizedDescription": "Android 17 (LineageOS 24) en iOS 26+, con JIT opcional vía StikDebug.",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit",
+      "developerName": "frs0n",
+      "subtitle": "Activa funciones ocultas editando MobileGestalt",
+      "localizedDescription": "Edita el MobileGestalt de tu iPhone desde el mismo iPhone, de frs0n. Código abierto (GPL-3.0) y gratis.\n\n¿Para qué sirve?\nMobileGestalt es el archivo donde iOS guarda qué funciones soporta tu equipo. GestaltEdit lo edita directamente en el dispositivo, sin computadora, con presets listos para activar funciones ocultas:\n• Isla Dinámica en modelos sin ella\n• Siri AI / Apple Intelligence y región de EE. UU.\n• Pantalla siempre activa (Always-On), tocar para despertar\n• Nombre del modelo, sonido de encendido, límite de carga\n• Botón de Acción, Camera Control, Apple Pencil, SOS por colisión\n• Stage Manager y funciones de iPad, compatibilidad de apps de iPad\n• Editor completo de campos para buscar y cambiar cualquier clave a mano\n• Respaldos automáticos con el antes y el después de cada cambio\n\nRequisitos:\n• iOS / iPadOS 27.0 o posterior, Modo Desarrollador activado\n\nCómo se instala:\n1. Agrega esta fuente en SideStore\n2. Busca GestaltEdit e instálalo (o baja el .ipa de github.com/frs0n/GestaltEdit/releases e impórtalo)\n3. Ábrelo, haz un respaldo primero y aplica los presets que quieras\n\n⚠️ Advertencia importante: MobileGestalt es configuración interna del sistema. Un valor malo puede romper funciones del iPhone y hasta obligar a restaurarlo. Haz respaldo antes de tocar nada, cambia una cosa a la vez y no toques lo que no entiendas. Una actualización de iOS puede borrar los cambios.\n\nProyecto original: github.com/frs0n/GestaltEdit",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/main/docs/icon.png",
+      "tintColor": "6C5CE7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "buildVersion": "14",
+          "date": "2026-11-16",
+          "size": 7261456,
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+          "localizedDescription": "Editor de MobileGestalt en el dispositivo con presets y respaldos.",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "Presets de MobileGestalt, región y respaldos",
+      "localizedDescription": "Otro editor de MobileGestalt para iPhone y iPad, de huamidev. Código abierto (GPL-3.0) y gratis.\n\n¿Para qué sirve?\nIgual que GestaltEdit, edita el MobileGestalt desde el dispositivo para activar funciones ocultas, con su propio enfoque:\n• Presets de dispositivo y ajustes de código de región\n• Editor de campos CacheExtra: buscar, agregar, editar y borrar claves\n• Respaldos verificados y restauración\n• Extras: fondos .tendies (PosterBoard), imágenes de lanzamiento de apps y sonidos del sistema\n• En español y varios idiomas más\n\nRequisitos:\n• iOS / iPadOS 27.0 a 27.3 beta 1 para editar en el dispositivo (en 27.3 beta 2+ ya no funciona el acceso; en 26.x solo edita archivos .plist locales)\n• Al firmar necesita un App Group usable: activa App Groups si SideStore lo pide\n\nCómo se instala:\n1. Agrega esta fuente en SideStore\n2. Busca GestaltX e instálalo (o baja el .ipa de github.com/huami1314/GestaltX/releases e impórtalo)\n3. Ábrelo, respalda primero y aplica los presets\n\n⚠️ Advertencia importante: MobileGestalt es configuración interna del sistema. Un valor malo puede romper funciones del iPhone y hasta obligar a restaurarlo. Haz respaldo antes de tocar nada, cambia una cosa a la vez y no toques lo que no entiendas. Una actualización de iOS puede borrar los cambios.\nNunca edites el MobileGestalt con dos apps a la vez sin volver a leer el estado actual.\n\nProyecto original: github.com/huami1314/GestaltX",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "8E8E93",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "date": "2026-11-13",
+          "size": 6774794,
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "localizedDescription": "Editor de MobileGestalt con presets, región y respaldos verificados.",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "subtitle": "Firma e instala .ipa desde tu iPhone",
+      "localizedDescription": "Firmador e instalador de apps en el propio iPhone, de Samara (khcrysalis). Código abierto (GPL-3.0) y gratis.\n\n¿Para qué sirve?\n• Firma e instala archivos .ipa directamente desde el iPhone, sin computadora\n• Explora e instala apps desde fuentes compatibles con AltStore (incluida esta)\n• Controla entitlements, bundle ID, nombre e icono al firmar\n\nImportante:\n• Feather firma con certificados del Apple Developer Program: necesitas tu propio certificado (.p12) y perfil de aprovisionamiento. Sin certificado no puede instalar\n• Nunca uses certificados de páginas raras: pueden revocarse y dejar tus apps sin abrir\n\nCómo se instala:\n1. Agrega esta fuente en SideStore e instala Feather (o su fuente oficial: raw.githubusercontent.com/khcrysalis/Feather/main/app-repo.json)\n2. Importa tu certificado y perfil en Ajustes\n3. Importa un .ipa o agrega una fuente y toca instalar\n\nProyecto original: github.com/khcrysalis/Feather",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "tintColor": "FF9500",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "size": 12598584,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "Firma e instala .ipa en el dispositivo con tu certificado.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "Máquinas virtuales: Windows y Linux en tu iPhone",
+      "localizedDescription": "Máquinas virtuales completas en iPhone y iPad, de osy, basado en QEMU. Código abierto (Apache-2.0) y gratis.\n\n¿Para qué sirve?\n• Corre Windows, Linux y otros sistemas dentro de tu iPhone o iPad\n• Emula procesadores x86_64, ARM64, RISC-V y más de 30 arquitecturas\n• Gráficos VGA con SPICE y aceleración JIT con TCG\n\nImportante:\n• Esta versión usa JIT: actívalo con StikDebug (también está en esta fuente) para que rinda bien. Sin JIT existe UTM SE, mucho más lento\n• Las máquinas virtuales pesan gigas: ten espacio libre\n\nCómo se instala:\n1. Agrega esta fuente en SideStore e instala UTM (o su fuente oficial: alt.getutm.app)\n2. Crea una máquina virtual o importa una imagen\n3. Activa el JIT con StikDebug antes de arrancarla\n\nProyecto original: github.com/utmapp/UTM · getutm.app",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "007AFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "1",
+          "date": "2026-11-18",
+          "size": 150730029,
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "localizedDescription": "Máquinas virtuales QEMU con JIT para iOS.",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "NES, SNES, N64, Game Boy y Nintendo DS",
+      "localizedDescription": "El emulador retro todo-en-uno de Riley Testut, el creador de AltStore. Código abierto (AGPL-3.0) y gratis, sin anuncios.\n\nConsolas: NES, SNES, Nintendo 64, Game Boy, Game Boy Color, Game Boy Advance y Nintendo DS.\n\n• Skins de controles personalizables y soporte de controles Bluetooth\n• Guardado rápido, trucos y sincronización\n• También está gratis en la App Store; esta es la versión de su GitHub\n\nCómo se instala: agrega esta fuente en SideStore, busca Delta e instálalo. Los juegos (ROMs) los pones tú: importa tus copias en la app. Esta fuente no incluye juegos.\n\nProyecto original: github.com/rileytestut/Delta",
+      "iconURL": "https://raw.githubusercontent.com/rileytestut/Delta/main/Resources/Assets.xcassets/Social%20Media/GitHubAppIcon.imageset/github.png",
+      "tintColor": "8E44AD",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2024-07-11",
+          "size": 87734964,
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+          "localizedDescription": "Emulador retro todo-en-uno.",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "com.oatmealdome.dolphinios-njb",
+      "developerName": "OatmealDome",
+      "subtitle": "GameCube y Wii en tu iPhone (beta)",
+      "localizedDescription": "Dolphin para iPhone y iPad, de OatmealDome (desarrollador de Dolphin). Código abierto y gratis. Es beta pública.\n\nConsolas: Nintendo GameCube y Wii.\n\n• Para velocidad completa activa el JIT con StikDebug (también está en esta fuente); sin JIT va como a mitad de velocidad\n• Soporte de controles y guardado de estados\n\nCómo se instala: agrega esta fuente en SideStore, busca DolphiniOS e instálalo, y activa el JIT antes de jugar. Los juegos (ROMs) los pones tú: importa tus copias en la app. Esta fuente no incluye juegos.\n\nProyecto original: github.com/OatmealDome/dolphin-ios",
+      "iconURL": "https://raw.githubusercontent.com/OatmealDome/dolphin-ios/master/Source/iOS/App/DolphiniOS/Assets.xcassets/AppIconBeta.appiconset/diosyellowbeta.png",
+      "tintColor": "F1C40F",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "1",
+          "date": "2026-06-20",
+          "size": 17963367,
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "localizedDescription": "Beta pública de Dolphin para iOS.",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp-free",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "Emulador de PSP",
+      "localizedDescription": "El emulador de PSP más conocido, de Henrik Rydgård. Código abierto (GPL-2.0) y gratis.\n\n• Juega tus juegos de PSP en HD, con guardado rápido y controles en pantalla o Bluetooth\n• Con JIT (StikDebug, en esta fuente) rinde mejor en juegos pesados\n\nCómo se instala: agrega esta fuente en SideStore, busca PPSSPP e instálalo. Los juegos (ROMs) los pones tú: importa tus copias en la app. Esta fuente no incluye juegos.\n\nProyecto original: github.com/hrydgard/ppsspp · ppsspp.org",
+      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+      "tintColor": "2471A3",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 20507061,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "localizedDescription": "Emulador de PSP para iOS.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-EMU",
+      "subtitle": "RetroArch y más: decenas de consolas",
+      "localizedDescription": "Emulador retro multiplataforma del equipo Provenance-EMU, con núcleos de RetroArch. Código abierto y gratis.\n\nConsolas: Atari, NES, SNES, Genesis, Game Boy, GBA, Nintendo 64, PlayStation, PSP, Dreamcast, GameCube y muchas más.\n\n• Biblioteca con carátulas, sincronización por iCloud, filtros de video y trucos\n• Ojo: el .ipa pesa como 1 GB\n\nCómo se instala: agrega esta fuente en SideStore, busca Provenance e instálalo (o su fuente oficial: provenance-emu.com/apps.json). Los juegos (ROMs) los pones tú: importa tus copias en la app. Esta fuente no incluye juegos.\n\nProyecto original: github.com/Provenance-Emu/Provenance",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "tintColor": "C0392B",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-03-14",
+          "size": 1076407494,
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "localizedDescription": "Emulador retro multiplataforma con RetroArch.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "MeloNX",
+      "bundleIdentifier": "com.stossy11.MeloNX",
+      "developerName": "Stossy11 / MeloNX Team",
+      "subtitle": "Emulador de Nintendo Switch para iPhone y iPad.",
+      "localizedDescription": "MeloNX es un emulador de Nintendo Switch para iOS basado en Ryujinx, de código abierto (licencia MeloNX, basada en MIT).\n\nQUÉ ES Y PARA QUÉ SIRVE\nPermite correr juegos de Nintendo Switch en el iPhone o iPad. Es el emulador de Switch más conocido en iOS y sigue en desarrollo activo.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer. OJO: no se instala como una app normal — necesita JIT obligatorio (actívalo con StikDebug, que también está en esta fuente) y el permiso de memoria aumentada (Increased Memory Limit); con cuenta gratuita de Apple hay un método experimental con una app de entitlement, y la guía oficial está en melonx.org. Sin JIT no arranca.\n\nREQUISITOS Y AVISOS\nRecomendado iPhone 15 Pro o más nuevo (o iPad Pro M1 o más nuevo); en equipos con menos RAM muchos juegos se cierran. Necesitas tus propias keys, firmware y juegos extraídos de tu propia Switch: esta fuente no incluye juegos ni archivos de Nintendo. El rendimiento varía mucho según el juego.",
+      "iconURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/melonx.png",
+      "tintColor": "AE34EB",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "1",
+          "date": "2026-10-11",
+          "localizedDescription": "Última versión oficial: truco de memoria con extensiones, remapeo de controles, AirPlay en iOS 27 y MetalFX.",
+          "downloadURL": "https://github.com/Zeus-JT/jt-source/releases/download/melonx-2.7/MeloNX.ipa",
+          "size": 49196463,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee Team",
+      "subtitle": "Reproductor de video privado, sin anuncios.",
+      "localizedDescription": "Yattee es un reproductor de video de código abierto (AGPL-3.0) para iPhone, iPad, Apple TV y Mac, enfocado en privacidad.\n\nQUÉ ES Y PARA QUÉ SIRVE\nPermite ver videos de YouTube y otras plataformas a través de instancias públicas (Invidious/Piped) o tu propio servidor, sin cuenta de Google y sin rastreo. Tiene Picture in Picture, audio en segundo plano, SponsorBlock para saltar patrocinios, cola de reproducción e historial.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer. Al abrirla por primera vez, elige una instancia pública en los ajustes para empezar a ver videos.\n\nAVISOS\nEs una app legal de código abierto, no es YouTube Premium: no incluye descargas oficiales ni funciones de pago de YouTube. La disponibilidad depende de las instancias públicas; si una falla, cambia a otra en ajustes.",
+      "iconURL": "https://raw.githubusercontent.com/yattee/yattee/main/assets/yattee-logo.png",
+      "tintColor": "FF3B30",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0.0-beta.278",
+          "buildVersion": "278",
+          "date": "2026-10-31",
+          "localizedDescription": "Beta de Yattee 2 con nueva interfaz.",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+          "size": 39795855,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "RetroArch",
+      "bundleIdentifier": "com.libretro.RetroArch",
+      "developerName": "Libretro",
+      "subtitle": "El emulador retro más famoso del mundo.",
+      "localizedDescription": "RetroArch es la plataforma de emulación retro más conocida, de código abierto (GPL-3.0), del equipo Libretro.\n\nQUÉ ES Y PARA QUÉ SIRVE\nReúne decenas de núcleos de emulación en una sola app: NES, SNES, Game Boy, Nintendo 64, PlayStation, Sega, arcade y muchas más, con shaders, rebobinado, logros (RetroAchievements) y soporte de controles.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer. Ojo: el .ipa pesa unos 461 MB porque trae todos los núcleos incluidos. También está gratis en el App Store, pero esa versión no tiene JIT; esta versión sideload sí puede usarlo con StikDebug.\n\nAVISOS\nNecesitas tus propios juegos (ROMs) y, para algunos núcleos, archivos BIOS tuyos. Esta fuente no incluye juegos.",
+      "iconURL": "https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/apple/OSX/Media.xcassets/AppIcon.appiconset/appstore1024.png",
+      "tintColor": "000000",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.22.2",
+          "buildVersion": "1",
+          "date": "2026-01-01",
+          "localizedDescription": "Versión estable oficial de Libretro.",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+          "size": 461036714,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "VLC",
+      "bundleIdentifier": "org.videolan.vlc-ios",
+      "developerName": "VideoLAN",
+      "subtitle": "El reproductor multimedia más famoso del mundo.",
+      "localizedDescription": "VLC es el reproductor multimedia libre y de código abierto más conocido del mundo, del proyecto VideoLAN (GPL-2.0/MPL-2.0).\n\nQUÉ ES Y PARA QUÉ SIRVE\nReproduce prácticamente cualquier formato de video y audio sin convertir: MKV, AVI, MP4, FLAC y más. Tiene biblioteca multimedia, transferencia por WiFi, subtítulos, streaming desde servidores SMB/FTP/WebDAV y soporte de Chromecast.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer. También está gratis en el App Store; esta es la versión oficial que VideoLAN publica en sus propios servidores.\n\nAVISOS\nSin anuncios, sin rastreo y completamente gratis.",
+      "iconURL": "https://raw.githubusercontent.com/videolan/vlc-ios/master/Resources/iOS/Images.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "tintColor": "FF7900",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.6.4",
+          "buildVersion": "1",
+          "date": "2025-01-01",
+          "localizedDescription": "Versión oficial publicada por VideoLAN.",
+          "downloadURL": "https://get.videolan.org/vlc-iOS/3.6.4/VLC-iOS.ipa",
+          "size": 91516398,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois and contributors",
+      "subtitle": "Terminal de Linux en tu iPhone.",
+      "localizedDescription": "iSH es una terminal de Linux (Alpine) que corre localmente en tu iPhone o iPad, de código abierto (GPL-3.0).\n\nQUÉ ES Y PARA QUÉ SIRVE\nTe da una shell de Linux completa sin jailbreak: puedes usar apk para instalar paquetes, correr scripts, usar ssh, python, git y herramientas de consola, todo dentro de la app.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer. Al abrirla tendrás la terminal lista; escribe «apk add» seguido del paquete que quieras instalar.\n\nAVISOS\nEs un emulador x86 en modo usuario, así que es más lento que Linux real y no todo programa funciona. También está gratis en el App Store.",
+      "iconURL": "https://ish.app/assets/icon-full.png",
+      "tintColor": "000000",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "Build 813",
+          "buildVersion": "813",
+          "date": "2026-08-22",
+          "localizedDescription": "Compilación automática diaria.",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Flappy Bird",
+      "bundleIdentifier": "org.brandonplank.flappybird",
+      "developerName": "Brandon Plank",
+      "subtitle": "El clásico Flappy Bird de vuelta en tu iPhone.",
+      "localizedDescription": "Flappy Bird es el revival de código abierto del juego legendario de Dong Nguyen, hecho por Brandon Plank y recomendado en la fuente comunitaria oficial de SideStore.\n\nQUÉ ES Y PARA QUÉ SIRVE\nEl juego de siempre: toca para aletear, pasa entre las tuberías y aguanta lo más que puedas. Simple, adictivo y sin cuentas ni anuncios raros.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer y a jugar.\n\nAVISOS\nEs una recreación hecha por la comunidad, no la app original de 2014.",
+      "iconURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/flappybird.png",
+      "tintColor": "49CC48",
+      "category": "games",
+      "screenshots": [
+        "https://i.imgur.com/nIq1VVv.png",
+        "https://i.imgur.com/TZBdg7M.png"
+      ],
+      "versions": [
+        {
+          "version": "4.3",
+          "buildVersion": "1",
+          "date": "2022-06-14",
+          "localizedDescription": "Versión de la fuente comunitaria de SideStore.",
+          "downloadURL": "https://github.com/Zeus-JT/jt-source/releases/download/flappybird-4.3/org.brandonplank.flappybird.ipa",
+          "size": 2099365,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "AltStore",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut",
+      "subtitle": "La tienda alternativa original para iPhone.",
+      "localizedDescription": "AltStore es la tienda alternativa original de Riley Testut, de la que nació SideStore. Código abierto.\n\nQUÉ ES Y PARA QUÉ SIRVE\nInstala apps fuera del App Store firmándolas con tu Apple ID, usando fuentes como esta. Es el proyecto padre de todo este mundo.\n\nCÓMO INSTALARLA\nLa primera instalación se hace con computadora (AltServer) o desde SideStore/LiveContainer. Necesita iOS 17.4 o superior en esta versión.\n\nAVISOS\nCon Apple ID gratuito solo 3 apps firmadas a la vez y renovación cada 7 días.",
+      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "tintColor": "018084",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.4",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "Versión oficial más reciente.",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "size": 40617151,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "SparseBox",
+      "bundleIdentifier": "com.kdt.sparsebox",
+      "developerName": "khanhduytran0",
+      "subtitle": "Guarda datos de apps fuera de su carpeta.",
+      "localizedDescription": "SparseBox es una herramienta de la comunidad, de código abierto, que aprovecha un truco de iOS para guardar datos de apps fuera de su carpeta normal.\n\nQUÉ ES Y PARA QUÉ SIRVE\nPermite desactivar una app y activar otra sin perder sus datos, parecido a los espacios de SideStore. Los datos quedan guardados aunque la app caduque o la reinstales.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer.\n\nAVISOS\nUsa un fallo de iOS, así que una actualización de Apple puede dejar de hacerlo funcionar.",
+      "iconURL": "https://github.com/khanhduytran0.png",
+      "tintColor": "FF9500",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2025-12-12",
+          "localizedDescription": "Versión oficial más reciente.",
+          "downloadURL": "https://github.com/khanhduytran0/SparseBox/releases/download/2.0/SparseBox.ipa",
+          "size": 9357334,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty",
+      "subtitle": "Personaliza iOS y activa funciones ocultas.",
+      "localizedDescription": "Erosion es una caja de herramientas de personalización de código abierto que usa el escape de sandbox worse_query. Soporta iOS 26.0-26.7.3, 27.0-27.2.1 y 27.3 beta 1.\n\nQUÉ ES Y PARA QUÉ SIRVE\nEdita MobileGestalt para intentar activar funciones ocultas: Audio Mix, Audio Espacial, Responsive Shutter, Always-On, Stage Manager, límite de carga 80%, sonido de encendido, fondos personalizados y temas del marcador.\n\nCÓMO INSTALARLA\nInstálala desde esta fuente con SideStore o LiveContainer, conservando el permiso de App Group al firmar.\n\nAVISOS IMPORTANTES\nTocar MobileGestalt puede romper funciones: activar Apple Intelligence en un modelo sin soporte puede dejar el micrófono y Siri sin funcionar y obligar a formatear. Haz copia de seguridad antes, cambia una cosa a la vez y no actives funciones de otros modelos.",
+      "iconURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/erosion.png",
+      "tintColor": "8E8E93",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "localizedDescription": "Versión oficial más reciente.",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "size": 2464766,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "JT Transfer 2.5",
+      "identifier": "jt-transfer-2-5",
+      "caption": "Agregar archivos, Recibir y Safari arreglados.",
+      "date": "2026-12-21T20:40:00Z",
+      "tintColor": "2EC4B6"
+    },
+    {
+      "title": "⭐ Mis apps",
+      "identifier": "mis-apps-2026-12-21",
+      "caption": "Apps creadas por Jeremy, de primeras en la fuente.",
+      "date": "2026-12-21T05:46:00Z",
+      "tintColor": "2EC4B6",
+      "imageURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/jtfiles.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT/jt-files"
+    },
+    {
+      "title": "¡Mi primera app: JT Files!",
+      "identifier": "jtfiles-2026-12-21",
+      "caption": "Comparte archivos por WiFi, creada por Jeremy.",
+      "date": "2026-12-21T05:40:00Z",
+      "tintColor": "2EC4B6",
+      "imageURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/jtfiles.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT/jt-files"
+    },
+    {
+      "title": "¡Nuevo en JT Source: Erosion!",
+      "identifier": "erosion-2026-12-21",
+      "caption": "Personaliza iOS y activa funciones ocultas, con cuidado.",
+      "date": "2026-12-21T05:30:00Z",
+      "tintColor": "8E8E93",
+      "imageURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/erosion.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: AltStore y SparseBox!",
+      "identifier": "altstore-sparsebox-2026-12-21",
+      "caption": "La tienda original y el truco para desactivar y activar apps sin perder datos.",
+      "date": "2026-12-21T04:45:00Z",
+      "tintColor": "018084",
+      "imageURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: Flappy Bird!",
+      "identifier": "flappybird-2026-12-20",
+      "caption": "El clásico de vuelta, desde la fuente comunitaria de SideStore.",
+      "date": "2026-12-20T17:30:00Z",
+      "tintColor": "49CC48",
+      "imageURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/flappybird.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: SideStore!",
+      "identifier": "sidestore-2026-12-20",
+      "caption": "La tienda alternativa más famosa, versión estable oficial.",
+      "date": "2026-12-20T17:15:00Z",
+      "tintColor": "8A2BE2",
+      "imageURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: iSH!",
+      "identifier": "ish-2026-12-20",
+      "caption": "Terminal de Linux completa en tu iPhone, sin jailbreak.",
+      "date": "2026-12-20T17:10:00Z",
+      "tintColor": "000000",
+      "imageURL": "https://ish.app/assets/icon-full.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: VLC!",
+      "identifier": "vlc-2026-12-20",
+      "caption": "El reproductor multimedia más famoso del mundo, versión oficial de VideoLAN.",
+      "date": "2026-12-20T16:40:00Z",
+      "tintColor": "FF7900",
+      "imageURL": "https://raw.githubusercontent.com/videolan/vlc-ios/master/Resources/iOS/Images.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: RetroArch!",
+      "identifier": "retroarch-2026-12-20",
+      "caption": "El emulador retro más famoso, versión oficial de Libretro.",
+      "date": "2026-12-20T16:35:00Z",
+      "tintColor": "000000",
+      "imageURL": "https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/apple/OSX/Media.xcassets/AppIcon.appiconset/appstore1024.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: Yattee!",
+      "identifier": "yattee-2026-12-20",
+      "caption": "Reproductor de video privado y sin anuncios, de código abierto.",
+      "date": "2026-12-20T16:30:00Z",
+      "tintColor": "FF3B30",
+      "imageURL": "https://raw.githubusercontent.com/yattee/yattee/main/assets/yattee-logo.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "¡Nuevo en JT Source: MeloNX!",
+      "identifier": "melonx-2026-12-20",
+      "caption": "Emulador de Nintendo Switch para iPhone y iPad. Necesita JIT con StikDebug.",
+      "date": "2026-12-20T15:45:00Z",
+      "tintColor": "AE34EB",
+      "imageURL": "https://raw.githubusercontent.com/Zeus-JT/jt-source/main/icons/melonx.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
+    {
+      "title": "Emuladores en JT Source 🎮",
+      "identifier": "emulators",
+      "caption": "Delta, DolphiniOS, PPSSPP y Provenance.",
+      "date": "2026-12-20",
+      "tintColor": "8E44AD",
+      "notify": false
+    },
+    {
+      "title": "Nuevas apps en JT Source: LiveContainer, Feather y UTM 🧰",
+      "identifier": "more-tools",
+      "caption": "Tres herramientas más del mundo sideload.",
+      "date": "2026-12-20",
+      "tintColor": "5E5CE6",
+      "notify": false
+    },
+    {
+      "title": "Nuevas apps en JT Source: GestaltEdit y GestaltX 🛠️",
+      "identifier": "gestalt",
+      "caption": "Editores de MobileGestalt para activar funciones ocultas.",
+      "date": "2026-12-20",
+      "tintColor": "6C5CE7",
+      "notify": false
+    },
+    {
+      "title": "Nueva app en JT Source: Andarium 🤖",
+      "identifier": "andarium",
+      "caption": "Android 17 completo dentro de tu iPhone.",
+      "date": "2026-12-20",
+      "tintColor": "0E7C86",
+      "notify": false
+    },
+    {
+      "title": "Nueva app en JT Source: iPadn 📦",
+      "identifier": "ipadn",
+      "caption": "Recupera apps removidas de la App Store que ya habías descargado.",
+      "date": "2026-12-20",
+      "tintColor": "111111",
+      "notify": false
+    },
+    {
+      "title": "Nueva app en JT Source: StikDebug ⚡",
+      "identifier": "stikdebug",
+      "caption": "Activa el JIT desde tu iPhone para Henge y emuladores.",
+      "date": "2026-12-20",
+      "tintColor": "3B86F7",
+      "notify": false
+    },
+    {
+      "title": "Nueva app en JT Source: Henge 🖥️",
+      "identifier": "henge",
+      "caption": "macOS corriendo en tu iPhone. Sí, de verdad.",
+      "date": "2026-12-20",
+      "tintColor": "2E6BFF",
+      "notify": false
+    },
+    {
+      "title": "Primera app en JT Source: WQ Files 🎉",
+      "identifier": "wqfiles",
+      "caption": "Explora los datos de tus apps, limpia caché y haz respaldos sin jailbreak.",
+      "date": "2026-12-20",
+      "tintColor": "1E8FC7",
+      "notify": false
+    }
+  ]
+}
