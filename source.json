@@ -98,12 +98,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.80",
-          "buildVersion": "143",
-          "date": "2026-12-20",
-          "size": 4250537,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "localizedDescription": "Windows keep several places open at once, each with its own tabs. Favorites can be reordered, thumbnails load more reliably, and SQLite databases keep their -wal through copy, delete, import and restore. Many smaller fixes from a full code review.",
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "size": 4304521,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "localizedDescription": "A pie chart shows what takes up space in a folder. Importing a folder can merge into an existing one. Search in text files, a compact list with one line per item, WebP pictures and animated GIFs. Library/Caches and Preferences open again on iOS 27.2 and later.",
           "minOSVersion": "15.0"
         }
       ]
