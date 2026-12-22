@@ -1,0 +1,28 @@
+name: Actualizar JT Source
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar nuevas versiones
+        run: python3 scripts/update_source.py
+      - name: Guardar cambios si los hay
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add source.json
+            git commit -m "Actualizar WQ Files a la última versión oficial"
+            git push
+          else
+            echo "Sin cambios"
+          fi
