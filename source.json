@@ -214,11 +214,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.3.1",
+          "version": "3.0.2",
           "buildVersion": "14",
-          "date": "2026-11-16",
-          "size": 7261456,
-          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+          "date": "2026-12-22",
+          "size": 7280455,
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
           "localizedDescription": "Editor de MobileGestalt en el dispositivo con presets y respaldos.",
           "minOSVersion": "26.0"
         }
@@ -235,11 +235,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1.1",
+          "version": "1.2.4",
           "buildVersion": "11140102",
-          "date": "2026-11-13",
-          "size": 6774794,
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "date": "2026-12-22",
+          "size": 7142403,
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
           "localizedDescription": "Editor de MobileGestalt con presets, región y respaldos verificados.",
           "minOSVersion": "26.0"
         }
@@ -340,11 +340,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.0.1",
+          "version": "2.0.2",
           "buildVersion": "1",
-          "date": "2026-12-16",
-          "size": 20507061,
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "date": "2026-12-22",
+          "size": 20556282,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
           "localizedDescription": "Emulador de PSP para iOS.",
           "minOSVersion": "15.0"
         }
