@@ -607,9 +607,45 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "Personalización profunda de iOS sin jailbreak",
+      "localizedDescription": "Facet es una herramienta de personalización profunda para iPhone y iPad, del creador de GestaltX (huamidev). Código abierto (GPL-3.0) y gratis.\n\nQUÉ ES Y PARA QUÉ SIRVE\nDesbloquea ajustes ocultos del sistema sin jailbreak:\n• Cámara: interruptores ocultos como Smart Framing (la cámara te sigue y te centra sola), Cinematic audio mixing, TrueVideo, histograma en vivo, picture-in-picture del telefoto, indicadores profesionales y video dual frontal/trasero\n• Liquid Glass: quitar sombras y bordes brillantes, Dock con blur clásico, iconos planos y ajustar la opacidad\n• AirDrop permanente en modo «Todos», sin que se revierta a los 10 minutos\n• Emparejar Apple Watch entre versiones que normalmente no se pueden emparejar, sin perder los datos del Watch (no agrega esferas)\n• Iconos personalizados, badges de apps, barra de estado (operador, señal en dBm, segundos en la hora), fondos de CarPlay, caras de tarjetas de Wallet y tema del teclado de código\n• Ajustes del sistema: Safari sin límite de 500 pestañas, tonos de grabación de llamada, widgets de Control Center y más\n• Respaldos automáticos y restauración con un toque en casi todo\n\nREQUISITOS\n• iOS 26.0 a 27.4 beta (o TrollStore). No necesita App Group ni archivo de emparejamiento.\n\nCÓMO INSTALARLA\n1. Agrega esta fuente en SideStore\n2. Busca Facet e instálala (o baja el .ipa de github.com/huami1314/Facet/releases e impórtalo en SideStore, AltStore o LiveContainer)\n3. Ábrela, elige la herramienta y toca Apply. Los interruptores de Cámara y Safari aplican al cerrar y reabrir esa app; otros piden Refresh SpringBoard.\n\n⚠️ AVISOS IMPORTANTES\nFacet toca configuración interna del sistema. Activa las funciones de otros modelos de una en una y con respaldo: un interruptor que tu hardware no soporta puede no hacer nada o romper algo (activar Apple Intelligence en un modelo sin soporte ya dejó un iPhone sin micrófono ni Siri y obligó a formatearlo). Si algo falla, apaga el interruptor, toca Apply y reabre la app para revertir. Personal Photographer necesita Apple Intelligence; en un iPhone 15 normal no va a funcionar de verdad.\n\nProyecto original: github.com/huami1314/Facet",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "5E5CE6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "AirDrop permanente en «Todos», emparejar Apple Watch entre versiones, personalización de Liquid Glass, fondos de CarPlay, tema del teclado de código y más ajustes del sistema, con respaldos y restauración.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": [
+    {
+      "title": "¡Nuevo en JT Source: Facet!",
+      "identifier": "facet-2026-12-23",
+      "caption": "Personalización profunda sin jailbreak: cámara, Liquid Glass, AirDrop permanente y más.",
+      "date": "2026-12-23T16:15:00Z",
+      "tintColor": "5E5CE6",
+      "imageURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "notify": true,
+      "url": "https://github.com/Zeus-JT"
+    },
     {
       "title": "JT Transfer 2.5",
       "identifier": "jt-transfer-2-5",
