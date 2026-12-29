@@ -98,12 +98,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.94",
-          "buildVersion": "163",
-          "date": "2026-12-27",
-          "size": 4429123,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-          "localizedDescription": "Folders in your photo, music and ringtone libraries can no longer be deleted. Delete from Photos leaves no thumbnail behind. Videos open without controls over them, and Check hotd0g replaces hotd0g Local Setup. The Log names each app the Cache Cleaner cleaned.",
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "date": "2026-12-28",
+          "size": 4448155,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "localizedDescription": "Favorites follow their app when it gets a new folder. The Cache Cleaner has a Minimum Size that hides small apps. Change and Open unlocks files and folders whose own permissions keep WQ Files out.",
           "minOSVersion": "15.0"
         }
       ]
@@ -620,12 +620,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "0.2.6",
+          "version": "0.4.3",
           "buildVersion": "1",
-          "date": "2026-12-20",
+          "date": "2026-12-29",
           "localizedDescription": "AirDrop permanente en «Todos», emparejar Apple Watch entre versiones, personalización de Liquid Glass, fondos de CarPlay, tema del teclado de código y más ajustes del sistema, con respaldos y restauración.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909,
           "minOSVersion": "26.0"
         }
       ],
