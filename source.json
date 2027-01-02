@@ -594,12 +594,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0",
+          "version": "1.1",
           "buildVersion": "1",
-          "date": "2026-12-08",
+          "date": "2027-01-02",
           "localizedDescription": "Versión oficial más reciente.",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-          "size": 2464766,
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "size": 5789400,
           "minOSVersion": "26.0"
         }
       ],
